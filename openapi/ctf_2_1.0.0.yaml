@@ -10,6 +10,8 @@ paths:
           size: 1136
       - ParseRequestJSON:
           name: LWWADPLI_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewAccessTokenRequest
       - Mapping:
           combinations:
           - fromName: username
@@ -34,7 +36,7 @@ paths:
       - CreateObject:
           name: LWWADPLI_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/TokenResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/TokenResponse/properties
       - Mapping:
           combinations:
           - fromName: TOKEN
@@ -52,7 +54,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1events/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1events/get/parameters
       - AllocateIOArea:
           name: LCTFM202
           initWith: 0x00
@@ -93,7 +95,7 @@ paths:
           - CreateObject:
               name: CTFC202_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListEventsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListEventsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1events/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -156,7 +158,7 @@ paths:
           - CreateObject:
               name: CTFC202_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1events/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -216,7 +218,7 @@ paths:
           - CreateObject:
               name: CTFC302_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/GetEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/GetEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1events~1{eventID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -278,7 +280,7 @@ paths:
           - CreateObject:
               name: CTFC302_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1events~1{eventID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -302,7 +304,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1leaderboard~1{eventID}/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1leaderboard~1{eventID}/get/parameters
       - AllocateIOArea:
           name: LCTFM314
           initWith: 0x00
@@ -350,7 +352,7 @@ paths:
           - CreateObject:
               name: CTFC314_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/GetLeaderboardResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/GetLeaderboardResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1leaderboard~1{eventID}/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -395,7 +397,7 @@ paths:
           - CreateObject:
               name: CTFC314_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1leaderboard~1{eventID}/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -425,6 +427,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM303/fields'
       - ParseRequestJSON:
           name: CTFC303_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewRegistrationRequest
       - Mapping:
           from:
             $ref: '#/paths/~1registrations/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -462,7 +466,7 @@ paths:
           - CreateObject:
               name: CTFC303_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/NewRegistrationResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/NewRegistrationResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1registrations/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -491,7 +495,7 @@ paths:
           - CreateObject:
               name: CTFC303_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1registrations/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -551,7 +555,7 @@ paths:
           - CreateObject:
               name: CTFC304_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/GetRegistrationResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/GetRegistrationResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1registrations~1{registrationID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -577,7 +581,7 @@ paths:
           - CreateObject:
               name: CTFC304_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1registrations~1{registrationID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -607,6 +611,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM305/fields'
       - ParseRequestJSON:
           name: CTFC305_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/ActivateRegistrationRequest
       - Mapping:
           from:
             $ref: '#/paths/~1activations~1{registrationID}/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -651,7 +657,7 @@ paths:
           - CreateObject:
               name: CTFC305_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ActivateRegistrationResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ActivateRegistrationResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1activations~1{registrationID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -677,7 +683,7 @@ paths:
           - CreateObject:
               name: CTFC305_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1activations~1{registrationID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -727,7 +733,7 @@ paths:
           - CreateObject:
               name: CTFC290_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/GetCurrentUserResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/GetCurrentUserResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1me/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -765,7 +771,7 @@ paths:
           - CreateObject:
               name: CTFC290_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1me/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -789,7 +795,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1challenges/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1challenges/get/parameters
       - AllocateIOArea:
           name: LCTFM311
           initWith: 0x00
@@ -833,7 +839,7 @@ paths:
           - CreateObject:
               name: CTFC311_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListChallengesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListChallengesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1challenges/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -887,7 +893,7 @@ paths:
           - CreateObject:
               name: CTFC311_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1challenges/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -911,7 +917,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1challenges~1{challengeID}/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1challenges~1{challengeID}/get/parameters
       - AllocateIOArea:
           name: LCTFM312
           initWith: 0x00
@@ -959,7 +965,7 @@ paths:
           - CreateObject:
               name: CTFC312_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/GetChallengeResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/GetChallengeResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1challenges~1{challengeID}/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1009,7 +1015,7 @@ paths:
           - CreateObject:
               name: CTFC312_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1challenges~1{challengeID}/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1039,6 +1045,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM313/fields'
       - ParseRequestJSON:
           name: CTFC313_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewSubmissionRequest
       - Mapping:
           from:
             $ref: '#/paths/~1submissions/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -1076,7 +1084,7 @@ paths:
           - CreateObject:
               name: CTFC313_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/NewSubmissionResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/NewSubmissionResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1submissions/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -1108,7 +1116,7 @@ paths:
           - CreateObject:
               name: CTFC313_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1submissions/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -1132,7 +1140,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1myEvents/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1myEvents/get/parameters
       - AllocateIOArea:
           name: LCTFM206
           initWith: 0x00
@@ -1170,7 +1178,7 @@ paths:
           - CreateObject:
               name: CTFC206_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListMyEventsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListMyEventsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1myEvents/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1218,7 +1226,7 @@ paths:
           - CreateObject:
               name: CTFC206_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1myEvents/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1242,7 +1250,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1challengeLinks/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1challengeLinks/get/parameters
       - AllocateIOArea:
           name: LCTFM210
           initWith: 0x00
@@ -1286,7 +1294,7 @@ paths:
           - CreateObject:
               name: CTFC210_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListChallengeLinksResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListChallengeLinksResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1challengeLinks/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1322,7 +1330,7 @@ paths:
           - CreateObject:
               name: CTFC210_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1challengeLinks/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1346,7 +1354,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1prerequisites/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1prerequisites/get/parameters
       - AllocateIOArea:
           name: LCTFM212
           initWith: 0x00
@@ -1390,7 +1398,7 @@ paths:
           - CreateObject:
               name: CTFC212_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListPrerequisitesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListPrerequisitesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1prerequisites/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1426,7 +1434,7 @@ paths:
           - CreateObject:
               name: CTFC212_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1prerequisites/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1450,7 +1458,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1hints/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1hints/get/parameters
       - AllocateIOArea:
           name: LCTFM209
           initWith: 0x00
@@ -1497,7 +1505,7 @@ paths:
           - CreateObject:
               name: CTFC209_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListHintsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListHintsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1hints/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1539,7 +1547,7 @@ paths:
           - CreateObject:
               name: CTFC209_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1hints/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1569,6 +1577,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM315/fields'
       - ParseRequestJSON:
           name: CTFC315_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewHintUnlockRequest
       - Mapping:
           from:
             $ref: '#/paths/~1hintUnlocks/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -1603,7 +1613,7 @@ paths:
           - CreateObject:
               name: CTFC315_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/NewHintUnlockResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/NewHintUnlockResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1hintUnlocks/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -1635,7 +1645,7 @@ paths:
           - CreateObject:
               name: CTFC315_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1hintUnlocks/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -1695,7 +1705,7 @@ paths:
           - CreateObject:
               name: CTFC320_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/GetProgressResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/GetProgressResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1progress~1{eventID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -1742,7 +1752,7 @@ paths:
           - CreateObject:
               name: CTFC320_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1progress~1{eventID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -1766,7 +1776,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1progressSolves/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1progressSolves/get/parameters
       - AllocateIOArea:
           name: LCTFM214
           initWith: 0x00
@@ -1807,7 +1817,7 @@ paths:
           - CreateObject:
               name: CTFC214_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListProgressSolvesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListProgressSolvesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1progressSolves/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1849,7 +1859,7 @@ paths:
           - CreateObject:
               name: CTFC214_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1progressSolves/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1873,7 +1883,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1progressAwards/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1progressAwards/get/parameters
       - AllocateIOArea:
           name: LCTFM216
           initWith: 0x00
@@ -1914,7 +1924,7 @@ paths:
           - CreateObject:
               name: CTFC216_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListProgressAwardsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListProgressAwardsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1progressAwards/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1953,7 +1963,7 @@ paths:
           - CreateObject:
               name: CTFC216_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1progressAwards/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -1977,7 +1987,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1announcements/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1announcements/get/parameters
       - AllocateIOArea:
           name: LCTFM217
           initWith: 0x00
@@ -2018,7 +2028,7 @@ paths:
           - CreateObject:
               name: CTFC217_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListAnnouncementsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListAnnouncementsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1announcements/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2057,7 +2067,7 @@ paths:
           - CreateObject:
               name: CTFC217_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1announcements/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2087,6 +2097,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM321/fields'
       - ParseRequestJSON:
           name: CTFC321_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamRequest
       - Mapping:
           from:
             $ref: '#/paths/~1teams/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2121,7 +2133,7 @@ paths:
           - CreateObject:
               name: CTFC321_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/NewTeamResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1teams/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2153,7 +2165,7 @@ paths:
           - CreateObject:
               name: CTFC321_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1teams/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2183,6 +2195,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM322/fields'
       - ParseRequestJSON:
           name: CTFC322_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamMemberRequest
       - Mapping:
           from:
             $ref: '#/paths/~1teamMembers/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2217,7 +2231,7 @@ paths:
           - CreateObject:
               name: CTFC322_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/NewTeamMemberResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamMemberResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1teamMembers/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2246,7 +2260,7 @@ paths:
           - CreateObject:
               name: CTFC322_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1teamMembers/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2269,7 +2283,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1teamMembers/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1teamMembers/get/parameters
       - AllocateIOArea:
           name: LCTFM205
           initWith: 0x00
@@ -2310,7 +2324,7 @@ paths:
           - CreateObject:
               name: CTFC205_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ListTeamMembersResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ListTeamMembersResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1teamMembers/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2346,7 +2360,7 @@ paths:
           - CreateObject:
               name: CTFC205_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1teamMembers/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2370,7 +2384,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1teamMembers~1{playerID}/delete/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1teamMembers~1{playerID}/delete/parameters
       - AllocateIOArea:
           name: LCTFM323
           initWith: 0x00
@@ -2408,7 +2422,7 @@ paths:
       - CreateObject:
           name: CTFC323_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1teamMembers~1{playerID}/delete/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2448,6 +2462,8 @@ paths:
             toName: EVENTID
       - ParseRequestJSON:
           name: CTFC324_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/UpdateTeamCaptainRequest
       - Mapping:
           from:
             $ref: '#/paths/~1teamCaptains~1{eventID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -2469,7 +2485,7 @@ paths:
       - CreateObject:
           name: CTFC324_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1teamCaptains~1{eventID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2499,6 +2515,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFC291/fields'
       - ParseRequestJSON:
           name: CTFC291_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/ChangePassphraseRequest
       - Mapping:
           from:
             $ref: '#/paths/~1myPassphrase/put/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2523,7 +2541,7 @@ paths:
       - CreateObject:
           name: CTFC291_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1myPassphrase/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2553,6 +2571,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM306/fields'
       - ParseRequestJSON:
           name: CTFC306_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewParticipantRequest
       - Mapping:
           from:
             $ref: '#/paths/~1participants/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2587,7 +2607,7 @@ paths:
           - CreateObject:
               name: CTFC306_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/NewParticipantResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/NewParticipantResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1participants/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2619,7 +2639,7 @@ paths:
           - CreateObject:
               name: CTFC306_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1participants/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2643,7 +2663,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1players/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1players/get/parameters
       - AllocateIOArea:
           name: LCTFM403
           initWith: 0x00
@@ -2693,7 +2713,7 @@ paths:
           - CreateObject:
               name: CTFC403_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListPlayersResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListPlayersResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1players/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2747,7 +2767,7 @@ paths:
           - CreateObject:
               name: CTFC403_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1players/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -2807,7 +2827,7 @@ paths:
           - CreateObject:
               name: CTFC503_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminGetPlayerResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminGetPlayerResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1players~1{playerID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2857,7 +2877,7 @@ paths:
           - CreateObject:
               name: CTFC503_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1players~1{playerID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2919,7 +2939,7 @@ paths:
           - CreateObject:
               name: CTFC510X_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminDeletePlayerResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminDeletePlayerResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1players~1{playerID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -2945,7 +2965,7 @@ paths:
           - CreateObject:
               name: CTFC510X_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1players~1{playerID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3008,7 +3028,7 @@ paths:
           - CreateObject:
               name: CTFC510P_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminResetPlayerResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminResetPlayerResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1playerResets~1{playerID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3037,7 +3057,7 @@ paths:
           - CreateObject:
               name: CTFC510P_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1playerResets~1{playerID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3100,7 +3120,7 @@ paths:
           - CreateObject:
               name: CTFC510V_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminRevokePlayerResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminRevokePlayerResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1playerRevocations~1{playerID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3126,7 +3146,7 @@ paths:
           - CreateObject:
               name: CTFC510V_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1playerRevocations~1{playerID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3189,7 +3209,7 @@ paths:
           - CreateObject:
               name: CTFC510U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminResumePlayerResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminResumePlayerResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1playerResumptions~1{playerID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3215,7 +3235,7 @@ paths:
           - CreateObject:
               name: CTFC510U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1playerResumptions~1{playerID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3239,7 +3259,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1provisioningJobs/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1provisioningJobs/get/parameters
       - AllocateIOArea:
           name: LCTFM404
           initWith: 0x00
@@ -3286,7 +3306,7 @@ paths:
           - CreateObject:
               name: CTFC404_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListProvisioningJobsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListProvisioningJobsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1provisioningJobs/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -3361,7 +3381,7 @@ paths:
           - CreateObject:
               name: CTFC404_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1provisioningJobs/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -3421,7 +3441,7 @@ paths:
           - CreateObject:
               name: CTFC520_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminRetryJobResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminRetryJobResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1jobRetries~1{provJobID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3453,7 +3473,7 @@ paths:
           - CreateObject:
               name: CTFC520_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1jobRetries~1{provJobID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3513,7 +3533,7 @@ paths:
           - CreateObject:
               name: CTFC502_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminCloseEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminCloseEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventClosures~1{eventID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3542,7 +3562,7 @@ paths:
           - CreateObject:
               name: CTFC502_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventClosures~1{eventID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3605,7 +3625,7 @@ paths:
           - CreateObject:
               name: CTFC540_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminArchiveEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminArchiveEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventArchives~1{eventID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3634,7 +3654,7 @@ paths:
           - CreateObject:
               name: CTFC540_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventArchives~1{eventID}/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3696,7 +3716,7 @@ paths:
           - CreateObject:
               name: CTFC540D_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminArchiveEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminArchiveEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventArchives~1{eventID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3725,7 +3745,7 @@ paths:
           - CreateObject:
               name: CTFC540D_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventArchives~1{eventID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3755,6 +3775,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM001/fields'
       - ParseRequestJSON:
           name: CTFC001C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewRefTableRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1refTables/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -3796,7 +3818,7 @@ paths:
           - CreateObject:
               name: CTFC001C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewRefTableResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewRefTableResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1refTables/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3840,7 +3862,7 @@ paths:
           - CreateObject:
               name: CTFC001C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1refTables/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -3863,7 +3885,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1refTables/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1refTables/get/parameters
       - AllocateIOArea:
           name: LCTFM401
           initWith: 0x00
@@ -3907,7 +3929,7 @@ paths:
           - CreateObject:
               name: CTFC401_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListRefTablesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListRefTablesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1refTables/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -3955,7 +3977,7 @@ paths:
           - CreateObject:
               name: CTFC401_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1refTables/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -3979,7 +4001,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1refTables~1{tableID}/put/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1refTables~1{tableID}/put/parameters
       - AllocateIOArea:
           name: LCTFM001
           initWith: 0x00
@@ -4010,6 +4032,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC001U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateRefTableRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1refTables~1{tableID}/put/x-LWWProcessingSteps/5/ParseRequestJSON'
@@ -4042,7 +4066,7 @@ paths:
           - CreateObject:
               name: CTFC001U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateRefTableResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateRefTableResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1refTables~1{tableID}/put/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -4086,7 +4110,7 @@ paths:
           - CreateObject:
               name: CTFC001U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1refTables~1{tableID}/put/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -4109,7 +4133,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1refTables~1{tableID}/delete/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1refTables~1{tableID}/delete/parameters
       - AllocateIOArea:
           name: LCTFM001
           initWith: 0x00
@@ -4150,7 +4174,7 @@ paths:
       - CreateObject:
           name: CTFC001D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1refTables~1{tableID}/delete/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -4180,6 +4204,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM002/fields'
       - ParseRequestJSON:
           name: CTFC002C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1events/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -4255,7 +4281,7 @@ paths:
           - CreateObject:
               name: CTFC002C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4338,7 +4364,7 @@ paths:
           - CreateObject:
               name: CTFC002C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4361,7 +4387,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1events/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1events/get/parameters
       - AllocateIOArea:
           name: LCTFM402
           initWith: 0x00
@@ -4402,7 +4428,7 @@ paths:
           - CreateObject:
               name: CTFC402_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListEventsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListEventsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -4483,7 +4509,7 @@ paths:
           - CreateObject:
               name: CTFC402_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -4546,7 +4572,7 @@ paths:
           - CreateObject:
               name: CTFC002R_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminGetEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminGetEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events~1{eventID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4629,7 +4655,7 @@ paths:
           - CreateObject:
               name: CTFC002R_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events~1{eventID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4671,6 +4697,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC002U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1events~1{eventID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -4742,7 +4770,7 @@ paths:
           - CreateObject:
               name: CTFC002U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateEventResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events~1{eventID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4825,7 +4853,7 @@ paths:
           - CreateObject:
               name: CTFC002U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1events~1{eventID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4877,7 +4905,7 @@ paths:
       - CreateObject:
           name: CTFC002D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1events~1{eventID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -4907,6 +4935,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM007/fields'
       - ParseRequestJSON:
           name: CTFC007C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewChallengeRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1challenges/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -4955,7 +4985,7 @@ paths:
           - CreateObject:
               name: CTFC007C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewChallengeResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewChallengeResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5008,7 +5038,7 @@ paths:
           - CreateObject:
               name: CTFC007C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5031,7 +5061,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1challenges/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1challenges/get/parameters
       - AllocateIOArea:
           name: LCTFM407
           initWith: 0x00
@@ -5072,7 +5102,7 @@ paths:
           - CreateObject:
               name: CTFC407_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListChallengesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListChallengesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -5123,7 +5153,7 @@ paths:
           - CreateObject:
               name: CTFC407_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -5186,7 +5216,7 @@ paths:
           - CreateObject:
               name: CTFC007R_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminGetChallengeResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminGetChallengeResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges~1{challengeID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5239,7 +5269,7 @@ paths:
           - CreateObject:
               name: CTFC007R_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges~1{challengeID}/get/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5281,6 +5311,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC007U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateChallengeRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1challenges~1{challengeID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -5326,7 +5358,7 @@ paths:
           - CreateObject:
               name: CTFC007U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateChallengeResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateChallengeResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges~1{challengeID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5379,7 +5411,7 @@ paths:
           - CreateObject:
               name: CTFC007U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1challenges~1{challengeID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5431,7 +5463,7 @@ paths:
       - CreateObject:
           name: CTFC007D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1challenges~1{challengeID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5461,6 +5493,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM008/fields'
       - ParseRequestJSON:
           name: CTFC008C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewFlagRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1flags/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -5501,7 +5535,7 @@ paths:
           - CreateObject:
               name: CTFC008C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewFlagResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewFlagResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1flags/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5548,7 +5582,7 @@ paths:
           - CreateObject:
               name: CTFC008C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1flags/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5571,7 +5605,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1flags/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1flags/get/parameters
       - AllocateIOArea:
           name: LCTFM408
           initWith: 0x00
@@ -5612,7 +5646,7 @@ paths:
           - CreateObject:
               name: CTFC408_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListFlagsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListFlagsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1flags/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -5663,7 +5697,7 @@ paths:
           - CreateObject:
               name: CTFC408_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1flags/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -5706,6 +5740,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC008U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateFlagRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1flags~1{flagID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -5740,7 +5776,7 @@ paths:
           - CreateObject:
               name: CTFC008U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateFlagResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateFlagResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1flags~1{flagID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5787,7 +5823,7 @@ paths:
           - CreateObject:
               name: CTFC008U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1flags~1{flagID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5839,7 +5875,7 @@ paths:
       - CreateObject:
           name: CTFC008D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1flags~1{flagID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5869,6 +5905,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM009/fields'
       - ParseRequestJSON:
           name: CTFC009C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewHintRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1hints/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -5913,7 +5951,7 @@ paths:
           - CreateObject:
               name: CTFC009C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewHintResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewHintResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1hints/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5963,7 +6001,7 @@ paths:
           - CreateObject:
               name: CTFC009C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1hints/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -5986,7 +6024,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1hints/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1hints/get/parameters
       - AllocateIOArea:
           name: LCTFM409
           initWith: 0x00
@@ -6027,7 +6065,7 @@ paths:
           - CreateObject:
               name: CTFC409_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListHintsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListHintsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1hints/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -6081,7 +6119,7 @@ paths:
           - CreateObject:
               name: CTFC409_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1hints/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -6124,6 +6162,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC009U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateHintRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1hints~1{hintID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -6162,7 +6202,7 @@ paths:
           - CreateObject:
               name: CTFC009U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateHintResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateHintResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1hints~1{hintID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6212,7 +6252,7 @@ paths:
           - CreateObject:
               name: CTFC009U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1hints~1{hintID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6264,7 +6304,7 @@ paths:
       - CreateObject:
           name: CTFC009D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1hints~1{hintID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6294,6 +6334,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM010/fields'
       - ParseRequestJSON:
           name: CTFC010C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewLinkRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1links/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -6334,7 +6376,7 @@ paths:
           - CreateObject:
               name: CTFC010C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewLinkResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewLinkResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1links/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6381,7 +6423,7 @@ paths:
           - CreateObject:
               name: CTFC010C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1links/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6404,7 +6446,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1links/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1links/get/parameters
       - AllocateIOArea:
           name: LCTFM410
           initWith: 0x00
@@ -6445,7 +6487,7 @@ paths:
           - CreateObject:
               name: CTFC410_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListLinksResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListLinksResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1links/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -6496,7 +6538,7 @@ paths:
           - CreateObject:
               name: CTFC410_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1links/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -6539,6 +6581,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC010U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateLinkRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1links~1{linkID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -6573,7 +6617,7 @@ paths:
           - CreateObject:
               name: CTFC010U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateLinkResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateLinkResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1links~1{linkID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6620,7 +6664,7 @@ paths:
           - CreateObject:
               name: CTFC010U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1links~1{linkID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6672,7 +6716,7 @@ paths:
       - CreateObject:
           name: CTFC010D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1links~1{linkID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6702,6 +6746,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM011/fields'
       - ParseRequestJSON:
           name: CTFC011C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventChallengeRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1eventChallenges/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -6765,7 +6811,7 @@ paths:
           - CreateObject:
               name: CTFC011C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewEventChallengeResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventChallengeResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventChallenges/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6830,7 +6876,7 @@ paths:
           - CreateObject:
               name: CTFC011C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventChallenges/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -6853,7 +6899,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1eventChallenges/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1eventChallenges/get/parameters
       - AllocateIOArea:
           name: LCTFM411
           initWith: 0x00
@@ -6894,7 +6940,7 @@ paths:
           - CreateObject:
               name: CTFC411_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListEventChallengesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListEventChallengesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventChallenges/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -6963,7 +7009,7 @@ paths:
           - CreateObject:
               name: CTFC411_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventChallenges/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -6987,7 +7033,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1eventChallenges~1{challengeID}/put/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1eventChallenges~1{challengeID}/put/parameters
       - AllocateIOArea:
           name: LCTFM011
           initWith: 0x00
@@ -7018,6 +7064,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC011U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventChallengeRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1eventChallenges~1{challengeID}/put/x-LWWProcessingSteps/5/ParseRequestJSON'
@@ -7072,7 +7120,7 @@ paths:
           - CreateObject:
               name: CTFC011U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateEventChallengeResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventChallengeResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventChallenges~1{challengeID}/put/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7137,7 +7185,7 @@ paths:
           - CreateObject:
               name: CTFC011U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1eventChallenges~1{challengeID}/put/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7160,7 +7208,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1eventChallenges~1{challengeID}/delete/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1eventChallenges~1{challengeID}/delete/parameters
       - AllocateIOArea:
           name: LCTFM011
           initWith: 0x00
@@ -7201,7 +7249,7 @@ paths:
       - CreateObject:
           name: CTFC011D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1eventChallenges~1{challengeID}/delete/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7231,6 +7279,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM012/fields'
       - ParseRequestJSON:
           name: CTFC012C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewPrerequisiteRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1prerequisites/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -7271,7 +7321,7 @@ paths:
           - CreateObject:
               name: CTFC012C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewPrerequisiteResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewPrerequisiteResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1prerequisites/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -7303,7 +7353,7 @@ paths:
           - CreateObject:
               name: CTFC012C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1prerequisites/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -7326,7 +7376,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1prerequisites/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1prerequisites/get/parameters
       - AllocateIOArea:
           name: LCTFM412
           initWith: 0x00
@@ -7373,7 +7423,7 @@ paths:
           - CreateObject:
               name: CTFC412_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListPrerequisitesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListPrerequisitesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1prerequisites/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7421,7 +7471,7 @@ paths:
           - CreateObject:
               name: CTFC412_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1prerequisites/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7445,7 +7495,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1prerequisites~1{challengeID}/delete/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1prerequisites~1{challengeID}/delete/parameters
       - AllocateIOArea:
           name: LCTFM012
           initWith: 0x00
@@ -7489,7 +7539,7 @@ paths:
       - CreateObject:
           name: CTFC012D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1prerequisites~1{challengeID}/delete/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7513,7 +7563,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1submissions/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1submissions/get/parameters
       - AllocateIOArea:
           name: LCTFM413
           initWith: 0x00
@@ -7566,7 +7616,7 @@ paths:
           - CreateObject:
               name: CTFC413_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListSubmissionsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListSubmissionsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1submissions/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7626,7 +7676,7 @@ paths:
           - CreateObject:
               name: CTFC413_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1submissions/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7650,7 +7700,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1solves/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1solves/get/parameters
       - AllocateIOArea:
           name: LCTFM414
           initWith: 0x00
@@ -7700,7 +7750,7 @@ paths:
           - CreateObject:
               name: CTFC414_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListSolvesResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListSolvesResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1solves/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7742,7 +7792,7 @@ paths:
           - CreateObject:
               name: CTFC414_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1solves/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7772,6 +7822,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM514/fields'
       - ParseRequestJSON:
           name: CTFC514C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminReverseSolveRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1solveReversals/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -7802,7 +7854,7 @@ paths:
       - CreateObject:
           name: CTFC514_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1solveReversals/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -7826,7 +7878,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1leaderboard~1{eventID}/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1leaderboard~1{eventID}/get/parameters
       - AllocateIOArea:
           name: LCTFM314
           initWith: 0x00
@@ -7874,7 +7926,7 @@ paths:
           - CreateObject:
               name: CTFC530_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminGetLeaderboardResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminGetLeaderboardResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1leaderboard~1{eventID}/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7916,7 +7968,7 @@ paths:
           - CreateObject:
               name: CTFC530_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1leaderboard~1{eventID}/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -7940,7 +7992,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1teams/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1teams/get/parameters
       - AllocateIOArea:
           name: LCTFM405
           initWith: 0x00
@@ -7981,7 +8033,7 @@ paths:
           - CreateObject:
               name: CTFC405_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListTeamsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListTeamsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1teams/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -8032,7 +8084,7 @@ paths:
           - CreateObject:
               name: CTFC405_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1teams/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -8056,7 +8108,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1awards/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1awards/get/parameters
       - AllocateIOArea:
           name: LCTFM416
           initWith: 0x00
@@ -8100,7 +8152,7 @@ paths:
           - CreateObject:
               name: CTFC416_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListAwardsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListAwardsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1awards/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -8154,7 +8206,7 @@ paths:
           - CreateObject:
               name: CTFC416_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1awards/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -8183,6 +8235,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM016/fields'
       - ParseRequestJSON:
           name: CTFC016C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAwardRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1awards/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -8226,7 +8280,7 @@ paths:
           - CreateObject:
               name: CTFC016C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewAwardResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAwardResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1awards/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8276,7 +8330,7 @@ paths:
           - CreateObject:
               name: CTFC016C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1awards/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8329,7 +8383,7 @@ paths:
       - CreateObject:
           name: CTFC016D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1awards~1{awardID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8353,7 +8407,7 @@ paths:
       x-LWWProcessingSteps:
       - ServicePathRequestVariables:
           variables:
-            $ref: ctf_1.0.0.yaml/paths/~1admin~1announcements/get/parameters
+            $ref: ctf_1.0.0.yaml#/paths/~1admin~1announcements/get/parameters
       - AllocateIOArea:
           name: LCTFM417
           initWith: 0x00
@@ -8394,7 +8448,7 @@ paths:
           - CreateObject:
               name: CTFC417_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminListAnnouncementsResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminListAnnouncementsResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1announcements/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -8445,7 +8499,7 @@ paths:
           - CreateObject:
               name: CTFC417_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1announcements/get/x-LWWProcessingSteps/1/AllocateIOArea/fields'
@@ -8474,6 +8528,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM017/fields'
       - ParseRequestJSON:
           name: CTFC017C_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAnnouncementRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1announcements/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -8514,7 +8570,7 @@ paths:
           - CreateObject:
               name: CTFC017C_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminNewAnnouncementResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAnnouncementResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1announcements/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8561,7 +8617,7 @@ paths:
           - CreateObject:
               name: CTFC017C_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1announcements/post/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8604,6 +8660,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC017U_JSNR
+          schema:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateAnnouncementRequest
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1announcements~1{announceID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -8638,7 +8696,7 @@ paths:
           - CreateObject:
               name: CTFC017U_RET_OK
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/AdminUpdateAnnouncementResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateAnnouncementResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1announcements~1{announceID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8685,7 +8743,7 @@ paths:
           - CreateObject:
               name: CTFC017U_RET_ERR
               properties:
-                $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+                $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
           - Mapping:
               from:
                 $ref: '#/paths/~1admin~1announcements~1{announceID}/put/x-LWWProcessingSteps/0/AllocateIOArea/fields'
@@ -8737,7 +8795,7 @@ paths:
       - CreateObject:
           name: CTFC017D_RET
           properties:
-            $ref: ctf_1.0.0.yaml/components/schemas/ShortResponse/properties
+            $ref: ctf_1.0.0.yaml#/components/schemas/ShortResponse/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1announcements~1{announceID}/delete/x-LWWProcessingSteps/0/AllocateIOArea/fields'

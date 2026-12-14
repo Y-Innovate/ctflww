@@ -63,7 +63,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1token/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1token/post/x-LWWProcessingSteps
   /events:
     summary: events
     get:
@@ -113,7 +113,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1events/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1events/get/x-LWWProcessingSteps
   /events/{eventID}:
     summary: events
     get:
@@ -157,7 +157,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1events~1{eventID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1events~1{eventID}/get/x-LWWProcessingSteps
   /leaderboard/{eventID}:
     summary: leaderboard
     get:
@@ -207,7 +207,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1leaderboard~1{eventID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1leaderboard~1{eventID}/get/x-LWWProcessingSteps
   /registrations:
     summary: registrations
     post:
@@ -262,7 +262,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1registrations/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1registrations/post/x-LWWProcessingSteps
   /registrations/{registrationID}:
     summary: registrations
     get:
@@ -306,7 +306,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1registrations~1{registrationID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1registrations~1{registrationID}/get/x-LWWProcessingSteps
   /activations/{registrationID}:
     summary: activations
     post:
@@ -368,7 +368,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1activations~1{registrationID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1activations~1{registrationID}/post/x-LWWProcessingSteps
   /me:
     summary: me
     get:
@@ -400,7 +400,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1me/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1me/get/x-LWWProcessingSteps
   /myPassphrase:
     summary: myPassphrase
     put:
@@ -456,7 +456,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1myPassphrase/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1myPassphrase/put/x-LWWProcessingSteps
   /myEvents:
     summary: myEvents
     get:
@@ -507,7 +507,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1myEvents/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1myEvents/get/x-LWWProcessingSteps
   /participants:
     summary: participants
     post:
@@ -563,7 +563,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1participants/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1participants/post/x-LWWProcessingSteps
   /challenges:
     summary: challenges
     get:
@@ -626,7 +626,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1challenges/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1challenges/get/x-LWWProcessingSteps
   /challenges/{challengeID}:
     summary: challenges
     get:
@@ -683,7 +683,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1challenges~1{challengeID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1challenges~1{challengeID}/get/x-LWWProcessingSteps
   /challengeLinks:
     summary: challengeLinks
     get:
@@ -746,7 +746,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1challengeLinks/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1challengeLinks/get/x-LWWProcessingSteps
   /prerequisites:
     summary: prerequisites
     get:
@@ -809,7 +809,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1prerequisites/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1prerequisites/get/x-LWWProcessingSteps
   /hints:
     summary: hints
     get:
@@ -878,7 +878,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1hints/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1hints/get/x-LWWProcessingSteps
   /hintUnlocks:
     summary: hintUnlocks
     post:
@@ -934,7 +934,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1hintUnlocks/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1hintUnlocks/post/x-LWWProcessingSteps
   /submissions:
     summary: submissions
     post:
@@ -990,7 +990,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1submissions/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1submissions/post/x-LWWProcessingSteps
   /progress/{eventID}:
     summary: progress
     get:
@@ -1041,7 +1041,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1progress~1{eventID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1progress~1{eventID}/get/x-LWWProcessingSteps
   /progressSolves:
     summary: progressSolves
     get:
@@ -1098,7 +1098,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1progressSolves/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1progressSolves/get/x-LWWProcessingSteps
   /progressAwards:
     summary: progressAwards
     get:
@@ -1155,7 +1155,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1progressAwards/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1progressAwards/get/x-LWWProcessingSteps
   /announcements:
     summary: announcements
     get:
@@ -1212,7 +1212,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1announcements/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1announcements/get/x-LWWProcessingSteps
   /teams:
     summary: teams
     post:
@@ -1268,7 +1268,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1teams/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1teams/post/x-LWWProcessingSteps
   /teamMembers:
     summary: teamMembers
     post:
@@ -1324,7 +1324,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1teamMembers/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1teamMembers/post/x-LWWProcessingSteps
     get:
       summary: List own team members
       operationId: listTeamMembers
@@ -1379,7 +1379,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1teamMembers/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1teamMembers/get/x-LWWProcessingSteps
   /teamMembers/{playerID}:
     summary: teamMembers
     delete:
@@ -1442,7 +1442,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1teamMembers~1{playerID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1teamMembers~1{playerID}/delete/x-LWWProcessingSteps
   /teamCaptains/{eventID}:
     summary: teamCaptains
     put:
@@ -1505,7 +1505,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1teamCaptains~1{eventID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1teamCaptains~1{eventID}/put/x-LWWProcessingSteps
   /admin/events:
     summary: 'Admin: events'
     get:
@@ -1562,7 +1562,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1events/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1events/get/x-LWWProcessingSteps
     post:
       summary: Create Event
       operationId: adminNewEvent
@@ -1616,7 +1616,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1events/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1events/post/x-LWWProcessingSteps
   /admin/events/{eventID}:
     summary: 'Admin: events'
     get:
@@ -1667,7 +1667,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1events~1{eventID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1events~1{eventID}/get/x-LWWProcessingSteps
     put:
       summary: Update Event
       operationId: adminUpdateEvent
@@ -1728,7 +1728,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1events~1{eventID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1events~1{eventID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete Event
       operationId: adminDeleteEvent
@@ -1783,7 +1783,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1events~1{eventID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1events~1{eventID}/delete/x-LWWProcessingSteps
   /admin/eventClosures/{eventID}:
     summary: 'Admin: eventClosures'
     post:
@@ -1840,7 +1840,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventClosures~1{eventID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventClosures~1{eventID}/post/x-LWWProcessingSteps
   /admin/eventArchives/{eventID}:
     summary: 'Admin: eventArchives'
     post:
@@ -1897,7 +1897,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventArchives~1{eventID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventArchives~1{eventID}/post/x-LWWProcessingSteps
     delete:
       summary: Restore an archived event to closed
       operationId: adminRestoreEvent
@@ -1952,7 +1952,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventArchives~1{eventID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventArchives~1{eventID}/delete/x-LWWProcessingSteps
   /admin/challenges:
     summary: 'Admin: challenges'
     get:
@@ -2009,7 +2009,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1challenges/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1challenges/get/x-LWWProcessingSteps
     post:
       summary: Create Challenge
       operationId: adminNewChallenge
@@ -2063,7 +2063,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1challenges/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1challenges/post/x-LWWProcessingSteps
   /admin/challenges/{challengeID}:
     summary: 'Admin: challenges'
     get:
@@ -2114,7 +2114,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1challenges~1{challengeID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1challenges~1{challengeID}/get/x-LWWProcessingSteps
     put:
       summary: Update Challenge
       operationId: adminUpdateChallenge
@@ -2175,7 +2175,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1challenges~1{challengeID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1challenges~1{challengeID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete Challenge
       operationId: adminDeleteChallenge
@@ -2230,7 +2230,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1challenges~1{challengeID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1challenges~1{challengeID}/delete/x-LWWProcessingSteps
   /admin/flags:
     summary: 'Admin: flags'
     get:
@@ -2287,7 +2287,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1flags/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1flags/get/x-LWWProcessingSteps
     post:
       summary: Create Flag
       operationId: adminNewFlag
@@ -2341,7 +2341,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1flags/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1flags/post/x-LWWProcessingSteps
   /admin/flags/{flagID}:
     summary: 'Admin: flags'
     put:
@@ -2404,7 +2404,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1flags~1{flagID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1flags~1{flagID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete Flag
       operationId: adminDeleteFlag
@@ -2459,7 +2459,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1flags~1{flagID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1flags~1{flagID}/delete/x-LWWProcessingSteps
   /admin/hints:
     summary: 'Admin: hints'
     get:
@@ -2516,7 +2516,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1hints/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1hints/get/x-LWWProcessingSteps
     post:
       summary: Create Hint
       operationId: adminNewHint
@@ -2570,7 +2570,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1hints/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1hints/post/x-LWWProcessingSteps
   /admin/hints/{hintID}:
     summary: 'Admin: hints'
     put:
@@ -2633,7 +2633,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1hints~1{hintID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1hints~1{hintID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete Hint
       operationId: adminDeleteHint
@@ -2688,7 +2688,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1hints~1{hintID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1hints~1{hintID}/delete/x-LWWProcessingSteps
   /admin/links:
     summary: 'Admin: links'
     get:
@@ -2745,7 +2745,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1links/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1links/get/x-LWWProcessingSteps
     post:
       summary: Create Link
       operationId: adminNewLink
@@ -2799,7 +2799,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1links/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1links/post/x-LWWProcessingSteps
   /admin/links/{linkID}:
     summary: 'Admin: links'
     put:
@@ -2862,7 +2862,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1links~1{linkID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1links~1{linkID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete Link
       operationId: adminDeleteLink
@@ -2917,7 +2917,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1links~1{linkID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1links~1{linkID}/delete/x-LWWProcessingSteps
   /admin/eventChallenges:
     summary: 'Admin: eventChallenges'
     get:
@@ -2974,7 +2974,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventChallenges/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventChallenges/get/x-LWWProcessingSteps
     post:
       summary: Put a challenge in an event
       operationId: adminNewEventChallenge
@@ -3028,7 +3028,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventChallenges/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventChallenges/post/x-LWWProcessingSteps
   /admin/eventChallenges/{challengeID}:
     summary: 'Admin: eventChallenges'
     put:
@@ -3097,7 +3097,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventChallenges~1{challengeID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventChallenges~1{challengeID}/put/x-LWWProcessingSteps
     delete:
       summary: Take a challenge without solves out of an event
       operationId: adminDeleteEventChallenge
@@ -3158,7 +3158,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1eventChallenges~1{challengeID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1eventChallenges~1{challengeID}/delete/x-LWWProcessingSteps
   /admin/prerequisites:
     summary: 'Admin: prerequisites'
     get:
@@ -3227,7 +3227,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1prerequisites/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1prerequisites/get/x-LWWProcessingSteps
     post:
       summary: Add a prerequisite
       operationId: adminNewPrerequisite
@@ -3281,7 +3281,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1prerequisites/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1prerequisites/post/x-LWWProcessingSteps
   /admin/prerequisites/{challengeID}:
     summary: 'Admin: prerequisites'
     delete:
@@ -3350,7 +3350,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1prerequisites~1{challengeID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1prerequisites~1{challengeID}/delete/x-LWWProcessingSteps
   /admin/submissions:
     summary: 'Admin: submissions'
     get:
@@ -3431,7 +3431,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1submissions/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1submissions/get/x-LWWProcessingSteps
   /admin/solves:
     summary: 'Admin: solves'
     get:
@@ -3506,7 +3506,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1solves/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1solves/get/x-LWWProcessingSteps
   /admin/solveReversals:
     summary: 'Admin: solveReversals'
     post:
@@ -3562,7 +3562,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1solveReversals/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1solveReversals/post/x-LWWProcessingSteps
   /admin/leaderboard/{eventID}:
     summary: 'Admin: leaderboard'
     get:
@@ -3619,7 +3619,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1leaderboard~1{eventID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1leaderboard~1{eventID}/get/x-LWWProcessingSteps
   /admin/teams:
     summary: 'Admin: teams'
     get:
@@ -3676,7 +3676,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1teams/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1teams/get/x-LWWProcessingSteps
   /admin/players:
     summary: 'Admin: players'
     get:
@@ -3751,7 +3751,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1players/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1players/get/x-LWWProcessingSteps
   /admin/players/{playerID}:
     summary: 'Admin: players'
     get:
@@ -3802,7 +3802,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1players~1{playerID}/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1players~1{playerID}/get/x-LWWProcessingSteps
     delete:
       summary: Delete the RACF userid of a revoked player; the row stays
       operationId: adminDeletePlayer
@@ -3857,7 +3857,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1players~1{playerID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1players~1{playerID}/delete/x-LWWProcessingSteps
   /admin/playerResets/{playerID}:
     summary: 'Admin: playerResets'
     post:
@@ -3914,7 +3914,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1playerResets~1{playerID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1playerResets~1{playerID}/post/x-LWWProcessingSteps
   /admin/playerRevocations/{playerID}:
     summary: 'Admin: playerRevocations'
     post:
@@ -3971,7 +3971,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1playerRevocations~1{playerID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1playerRevocations~1{playerID}/post/x-LWWProcessingSteps
   /admin/playerResumptions/{playerID}:
     summary: 'Admin: playerResumptions'
     post:
@@ -4028,7 +4028,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1playerResumptions~1{playerID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1playerResumptions~1{playerID}/post/x-LWWProcessingSteps
   /admin/provisioningJobs:
     summary: 'Admin: provisioningJobs'
     get:
@@ -4097,7 +4097,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1provisioningJobs/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1provisioningJobs/get/x-LWWProcessingSteps
   /admin/jobRetries/{provJobID}:
     summary: 'Admin: jobRetries'
     post:
@@ -4154,7 +4154,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1jobRetries~1{provJobID}/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1jobRetries~1{provJobID}/post/x-LWWProcessingSteps
   /admin/awards:
     summary: 'Admin: awards'
     get:
@@ -4217,7 +4217,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1awards/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1awards/get/x-LWWProcessingSteps
     post:
       summary: Give an award or penalty
       operationId: adminNewAward
@@ -4271,7 +4271,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1awards/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1awards/post/x-LWWProcessingSteps
   /admin/awards/{awardID}:
     summary: 'Admin: awards'
     delete:
@@ -4328,7 +4328,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1awards~1{awardID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1awards~1{awardID}/delete/x-LWWProcessingSteps
   /admin/announcements:
     summary: 'Admin: announcements'
     get:
@@ -4385,7 +4385,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1announcements/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1announcements/get/x-LWWProcessingSteps
     post:
       summary: Publish an announcement
       operationId: adminNewAnnouncement
@@ -4439,7 +4439,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1announcements/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1announcements/post/x-LWWProcessingSteps
   /admin/announcements/{announceID}:
     summary: 'Admin: announcements'
     put:
@@ -4502,7 +4502,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1announcements~1{announceID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1announcements~1{announceID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete an announcement
       operationId: adminDeleteAnnouncement
@@ -4557,7 +4557,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1announcements~1{announceID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1announcements~1{announceID}/delete/x-LWWProcessingSteps
   /admin/refTables:
     summary: 'Admin: refTables'
     get:
@@ -4620,7 +4620,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1refTables/get/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1refTables/get/x-LWWProcessingSteps
     post:
       summary: Create a reference entry
       operationId: adminNewRefTable
@@ -4674,7 +4674,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1refTables/post/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1refTables/post/x-LWWProcessingSteps
   /admin/refTables/{tableID}:
     summary: 'Admin: refTables'
     put:
@@ -4743,7 +4743,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1refTables~1{tableID}/put/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1refTables~1{tableID}/put/x-LWWProcessingSteps
     delete:
       summary: Delete a reference entry
       operationId: adminDeleteRefTable
@@ -4804,7 +4804,7 @@ paths:
         default:
           description: Unexpected error
       x-LWWProcessingSteps:
-        $ref: ctf_2_1.0.0.yaml/paths/~1admin~1refTables~1{tableID}/delete/x-LWWProcessingSteps
+        $ref: ctf_2_1.0.0.yaml#/paths/~1admin~1refTables~1{tableID}/delete/x-LWWProcessingSteps
 components:
   securitySchemes:
     bearerAuth:
