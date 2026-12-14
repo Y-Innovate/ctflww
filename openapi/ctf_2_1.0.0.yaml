@@ -10,8 +10,8 @@ paths:
           size: 1136
       - ParseRequestJSON:
           name: LWWADPLI_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewAccessTokenRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewAccessTokenRequest/properties
       - Mapping:
           combinations:
           - fromName: username
@@ -427,8 +427,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM303/fields'
       - ParseRequestJSON:
           name: CTFC303_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewRegistrationRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewRegistrationRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1registrations/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -611,8 +611,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM305/fields'
       - ParseRequestJSON:
           name: CTFC305_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/ActivateRegistrationRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/ActivateRegistrationRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1activations~1{registrationID}/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -1045,8 +1045,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM313/fields'
       - ParseRequestJSON:
           name: CTFC313_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewSubmissionRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewSubmissionRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1submissions/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -1577,8 +1577,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM315/fields'
       - ParseRequestJSON:
           name: CTFC315_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewHintUnlockRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewHintUnlockRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1hintUnlocks/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2097,8 +2097,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM321/fields'
       - ParseRequestJSON:
           name: CTFC321_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1teams/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2195,8 +2195,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM322/fields'
       - ParseRequestJSON:
           name: CTFC322_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamMemberRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewTeamMemberRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1teamMembers/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2462,8 +2462,8 @@ paths:
             toName: EVENTID
       - ParseRequestJSON:
           name: CTFC324_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/UpdateTeamCaptainRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/UpdateTeamCaptainRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1teamCaptains~1{eventID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -2515,8 +2515,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFC291/fields'
       - ParseRequestJSON:
           name: CTFC291_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/ChangePassphraseRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/ChangePassphraseRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1myPassphrase/put/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -2571,8 +2571,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM306/fields'
       - ParseRequestJSON:
           name: CTFC306_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/NewParticipantRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/NewParticipantRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1participants/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -3775,8 +3775,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM001/fields'
       - ParseRequestJSON:
           name: CTFC001C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewRefTableRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewRefTableRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1refTables/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -4032,8 +4032,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC001U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateRefTableRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateRefTableRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1refTables~1{tableID}/put/x-LWWProcessingSteps/5/ParseRequestJSON'
@@ -4204,8 +4204,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM002/fields'
       - ParseRequestJSON:
           name: CTFC002C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1events/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -4697,8 +4697,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC002U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1events~1{eventID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -4935,8 +4935,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM007/fields'
       - ParseRequestJSON:
           name: CTFC007C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewChallengeRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewChallengeRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1challenges/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -5311,8 +5311,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC007U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateChallengeRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateChallengeRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1challenges~1{challengeID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -5493,8 +5493,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM008/fields'
       - ParseRequestJSON:
           name: CTFC008C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewFlagRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewFlagRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1flags/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -5740,8 +5740,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC008U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateFlagRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateFlagRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1flags~1{flagID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -5905,8 +5905,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM009/fields'
       - ParseRequestJSON:
           name: CTFC009C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewHintRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewHintRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1hints/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -6162,8 +6162,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC009U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateHintRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateHintRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1hints~1{hintID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -6334,8 +6334,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM010/fields'
       - ParseRequestJSON:
           name: CTFC010C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewLinkRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewLinkRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1links/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -6581,8 +6581,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC010U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateLinkRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateLinkRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1links~1{linkID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
@@ -6746,8 +6746,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM011/fields'
       - ParseRequestJSON:
           name: CTFC011C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventChallengeRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewEventChallengeRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1eventChallenges/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -7064,8 +7064,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC011U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventChallengeRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateEventChallengeRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1eventChallenges~1{challengeID}/put/x-LWWProcessingSteps/5/ParseRequestJSON'
@@ -7279,8 +7279,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM012/fields'
       - ParseRequestJSON:
           name: CTFC012C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewPrerequisiteRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewPrerequisiteRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1prerequisites/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -7822,8 +7822,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM514/fields'
       - ParseRequestJSON:
           name: CTFC514C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminReverseSolveRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminReverseSolveRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1solveReversals/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -8235,8 +8235,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM016/fields'
       - ParseRequestJSON:
           name: CTFC016C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAwardRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAwardRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1awards/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -8528,8 +8528,8 @@ paths:
             $ref: '#/components/x-ioareas/LCTFM017/fields'
       - ParseRequestJSON:
           name: CTFC017C_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAnnouncementRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminNewAnnouncementRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1announcements/post/x-LWWProcessingSteps/1/ParseRequestJSON'
@@ -8660,8 +8660,8 @@ paths:
             toName: OPCODE
       - ParseRequestJSON:
           name: CTFC017U_JSNR
-          schema:
-            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateAnnouncementRequest
+          schemaProperties:
+            $ref: ctf_1.0.0.yaml#/components/schemas/AdminUpdateAnnouncementRequest/properties
       - Mapping:
           from:
             $ref: '#/paths/~1admin~1announcements~1{announceID}/put/x-LWWProcessingSteps/3/ParseRequestJSON'
